@@ -79,11 +79,11 @@ translate chinese strings:
 
   # renpy/common/00accessibility.rpy:180
   old "High Contrast Text"
-  new ""
+  new "高对比度文字"
 
   # renpy/common/00accessibility.rpy:182
   old "Enable"
-  new ""
+  new "启用"
 
   # renpy/common/00accessibility.rpy:193
   old "Self-Voicing"
@@ -107,7 +107,7 @@ translate chinese strings:
 
   # renpy/common/00accessibility.rpy:215
   old "Self-Voicing Volume Drop"
-  new ""
+  new "朗读时降低其他音量"
 
   # renpy/common/00accessibility.rpy:224
   old "The options on this menu are intended to improve accessibility. They may not work with all games, and some combinations of options may render the game unplayable. This is not an issue with the game or engine. For the best results when changing fonts, try to keep the text size the same as it originally was."
@@ -267,7 +267,7 @@ translate chinese strings:
 
   # renpy/common/00action_file.rpy:250
   old "%b %d, %H:%M"
-  new ""
+  new "%b %d, %H:%M"
 
   # renpy/common/00action_file.rpy:364
   old "Save slot %s: [text]"
@@ -283,15 +283,15 @@ translate chinese strings:
 
   # renpy/common/00action_file.rpy:577
   old "File page auto"
-  new ""
+  new "自动存档页"
 
   # renpy/common/00action_file.rpy:579
   old "File page quick"
-  new ""
+  new "快速存档页"
 
   # renpy/common/00action_file.rpy:581
   old "File page [text]"
-  new ""
+  new "存档第 [text] 页"
 
   # renpy/common/00action_file.rpy:780
   old "Next file page."
@@ -319,7 +319,7 @@ translate chinese strings:
 
   # renpy/common/00action_other.rpy:703
   old "Open [text] directory."
-  new ""
+  new "打开 [text] 目录。"
 
   # renpy/common/00director.rpy:708
   old "The interactive director is not enabled here."
@@ -339,31 +339,31 @@ translate chinese strings:
 
   # renpy/common/00director.rpy:1561
   old "(statement)"
-  new ""
+  new "（语句）"
 
   # renpy/common/00director.rpy:1562
   old "(tag)"
-  new ""
+  new "（标签）"
 
   # renpy/common/00director.rpy:1563
   old "(attributes)"
-  new ""
+  new "（属性）"
 
   # renpy/common/00director.rpy:1564
   old "(transform)"
-  new ""
+  new "（变换）"
 
   # renpy/common/00director.rpy:1589
   old "(transition)"
-  new ""
+  new "（转场）"
 
   # renpy/common/00director.rpy:1601
   old "(channel)"
-  new ""
+  new "（声道）"
 
   # renpy/common/00director.rpy:1602
   old "(filename)"
-  new ""
+  new "（文件名）"
 
   # renpy/common/00director.rpy:1631
   old "Change"
@@ -383,35 +383,35 @@ translate chinese strings:
 
   # renpy/common/00director.rpy:1674
   old "Statement:"
-  new ""
+  new "语句"
 
   # renpy/common/00director.rpy:1695
   old "Tag:"
-  new ""
+  new "标签"
 
   # renpy/common/00director.rpy:1711
   old "Attributes:"
-  new ""
+  new "属性"
 
   # renpy/common/00director.rpy:1729
   old "Transforms:"
-  new ""
+  new "变换"
 
   # renpy/common/00director.rpy:1748
   old "Behind:"
-  new ""
+  new "置于其后"
 
   # renpy/common/00director.rpy:1767
   old "Transition:"
-  new ""
+  new "转场"
 
   # renpy/common/00director.rpy:1785
   old "Channel:"
-  new ""
+  new "声道"
 
   # renpy/common/00director.rpy:1803
   old "Audio Filename:"
-  new ""
+  new "音频文件名"
 
   # renpy/common/00gui.rpy:445
   old "Are you sure?"
@@ -471,7 +471,7 @@ translate chinese strings:
 
   # renpy/common/00preferences.rpy:259
   old "display"
-  new ""
+  new "显示"
 
   # renpy/common/00preferences.rpy:271
   old "transitions"
@@ -495,11 +495,11 @@ translate chinese strings:
 
   # renpy/common/00preferences.rpy:308
   old "joystick"
-  new ""
+  new "摇杆"
 
   # renpy/common/00preferences.rpy:308
   old "joystick..."
-  new ""
+  new "摇杆…"
 
   # renpy/common/00preferences.rpy:315
   old "skip"
@@ -515,7 +515,7 @@ translate chinese strings:
 
   # renpy/common/00preferences.rpy:325
   old "begin skipping"
-  new ""
+  new "开始快进"
 
   # renpy/common/00preferences.rpy:329
   old "after choices"
@@ -527,99 +527,99 @@ translate chinese strings:
 
   # renpy/common/00preferences.rpy:338
   old "auto-forward time"
-  new ""
+  new "自动播放间隔"
 
   # renpy/common/00preferences.rpy:352
   old "auto-forward"
-  new ""
+  new "自动播放"
 
   # renpy/common/00preferences.rpy:359
   old "Auto forward"
-  new ""
+  new "自动播放"
 
   # renpy/common/00preferences.rpy:362
   old "auto-forward after click"
-  new ""
+  new "点击后继续自动播放"
 
   # renpy/common/00preferences.rpy:371
   old "automatic move"
-  new ""
+  new "自动移动"
 
   # renpy/common/00preferences.rpy:380
   old "wait for voice"
-  new ""
+  new "等待语音播放完毕"
 
   # renpy/common/00preferences.rpy:389
   old "voice sustain"
-  new ""
+  new "保留语音"
 
   # renpy/common/00preferences.rpy:398
   old "self voicing"
-  new ""
+  new "自动语音"
 
   # renpy/common/00preferences.rpy:407
   old "self voicing volume drop"
-  new ""
+  new "朗读时降低其他音量"
 
   # renpy/common/00preferences.rpy:415
   old "clipboard voicing"
-  new ""
+  new "剪贴板语音"
 
   # renpy/common/00preferences.rpy:424
   old "debug voicing"
-  new ""
+  new "调试语音"
 
   # renpy/common/00preferences.rpy:433
   old "emphasize audio"
-  new ""
+  new "突出音频"
 
   # renpy/common/00preferences.rpy:442
   old "rollback side"
-  new ""
+  new "回退区域"
 
   # renpy/common/00preferences.rpy:452
   old "gl powersave"
-  new ""
+  new "图形节能模式"
 
   # renpy/common/00preferences.rpy:458
   old "gl framerate"
-  new ""
+  new "图形帧率"
 
   # renpy/common/00preferences.rpy:461
   old "gl tearing"
-  new ""
+  new "画面撕裂"
 
   # renpy/common/00preferences.rpy:464
   old "font transform"
-  new ""
+  new "替换字体"
 
   # renpy/common/00preferences.rpy:467
   old "font size"
-  new ""
+  new "字号"
 
   # renpy/common/00preferences.rpy:475
   old "font line spacing"
-  new ""
+  new "行距"
 
   # renpy/common/00preferences.rpy:483
   old "system cursor"
-  new ""
+  new "系统鼠标指针"
 
   # renpy/common/00preferences.rpy:492
   old "renderer menu"
-  new ""
+  new "渲染设置"
 
   # renpy/common/00preferences.rpy:495
   old "accessibility menu"
-  new ""
+  new "辅助功能"
 
   # renpy/common/00preferences.rpy:498
   old "high contrast text"
-  new ""
+  new "高对比度文字"
 
   # renpy/common/00preferences.rpy:507
   old "audio when minimized"
-  new ""
+  new "最小化时播放声音"
 
   # renpy/common/00preferences.rpy:527
   old "main volume"
@@ -671,15 +671,15 @@ translate chinese strings:
 
   # renpy/common/_compat/gamemenu.rpym:198
   old "Empty Slot."
-  new ""
+  new "空存档位"
 
   # renpy/common/_compat/gamemenu.rpym:355
   old "Previous"
-  new ""
+  new "上一个"
 
   # renpy/common/_compat/gamemenu.rpym:362
   old "Next"
-  new ""
+  new "下一个"
 
   # renpy/common/_compat/preferences.rpym:428
   old "Joystick Mapping"
@@ -687,43 +687,43 @@ translate chinese strings:
 
   # renpy/common/_developer/developer.rpym:38
   old "Developer Menu"
-  new ""
+  new "开发者菜单"
 
   # renpy/common/_developer/developer.rpym:43
   old "Interactive Director (D)"
-  new ""
+  new "交互式导演工具 (D)"
 
   # renpy/common/_developer/developer.rpym:45
   old "Reload Game (Shift+R)"
-  new ""
+  new "重新加载游戏 (Shift+R)"
 
   # renpy/common/_developer/developer.rpym:47
   old "Console (Shift+O)"
-  new ""
+  new "控制台 (Shift+O)"
 
   # renpy/common/_developer/developer.rpym:49
   old "Variable Viewer"
-  new ""
+  new "变量查看器"
 
   # renpy/common/_developer/developer.rpym:51
   old "Image Location Picker"
-  new ""
+  new "图像位置选择器"
 
   # renpy/common/_developer/developer.rpym:53
   old "Filename List"
-  new ""
+  new "文件名列表"
 
   # renpy/common/_developer/developer.rpym:57
   old "Show Image Load Log (F4)"
-  new ""
+  new "显示图像加载日志 (F4)"
 
   # renpy/common/_developer/developer.rpym:60
   old "Hide Image Load Log (F4)"
-  new ""
+  new "隐藏图像加载日志 (F4)"
 
   # renpy/common/_developer/developer.rpym:63
   old "Image Attributes"
-  new ""
+  new "图像属性"
 
   # renpy/common/_developer/developer.rpym:90
   old "[name] [attributes] (hidden)"
@@ -735,119 +735,119 @@ translate chinese strings:
 
   # renpy/common/_developer/developer.rpym:143
   old "Nothing to inspect."
-  new ""
+  new "没有可检查的对象。"
 
   # renpy/common/_developer/developer.rpym:154
   old "Hide deleted"
-  new ""
+  new "隐藏已删除项"
 
   # renpy/common/_developer/developer.rpym:154
   old "Show deleted"
-  new ""
+  new "显示已删除项"
 
   # renpy/common/_developer/developer.rpym:278
   old "Return to the developer menu"
-  new ""
+  new "返回开发者菜单"
 
   # renpy/common/_developer/developer.rpym:443
   old "Rectangle: %r"
-  new ""
+  new "矩形区域 %r"
 
   # renpy/common/_developer/developer.rpym:448
   old "Mouse position: %r"
-  new ""
+  new "鼠标位置 %r"
 
   # renpy/common/_developer/developer.rpym:453
   old "Right-click or escape to quit."
-  new ""
+  new "右键单击或按 Esc 退出。"
 
   # renpy/common/_developer/developer.rpym:485
   old "Rectangle copied to clipboard."
-  new ""
+  new "已将矩形区域复制到剪贴板。"
 
   # renpy/common/_developer/developer.rpym:488
   old "Position copied to clipboard."
-  new ""
+  new "已将位置复制到剪贴板。"
 
   # renpy/common/_developer/developer.rpym:506
   old "Type to filter: "
-  new ""
+  new "输入文字筛选 "
 
   # renpy/common/_developer/developer.rpym:633
   old "Textures: [tex_count] ([tex_size_mb:.1f] MB)"
-  new ""
+  new "纹理 [tex_count] 张（[tex_size_mb:.1f] MB）"
 
   # renpy/common/_developer/developer.rpym:637
   old "Image cache: [cache_pct:.1f]% ([cache_size_mb:.1f] MB)"
-  new ""
+  new "图像缓存 [cache_pct:.1f]%（[cache_size_mb:.1f] MB）"
 
   # renpy/common/_developer/developer.rpym:647
   old "✔ "
-  new ""
+  new "✓ "
 
   # renpy/common/_developer/developer.rpym:650
   old "✘ "
-  new ""
+  new "× "
 
   # renpy/common/_developer/developer.rpym:655
   old "\n{color=#cfc}✔ predicted image (good){/color}\n{color=#fcc}✘ unpredicted image (bad){/color}\n{color=#fff}Drag to move.{/color}"
-  new ""
+  new "\n{color=#cfc}✓ 已预测到的图像（良好）{/color}\n{color=#fcc}× 未预测到的图像（较差）{/color}\n{color=#fff}拖动可移动。{/color}"
 
   # renpy/common/_developer/inspector.rpym:38
   old "Displayable Inspector"
-  new ""
+  new "显示对象检查器"
 
   # renpy/common/_developer/inspector.rpym:61
   old "Size"
-  new ""
+  new "大小"
 
   # renpy/common/_developer/inspector.rpym:65
   old "Style"
-  new ""
+  new "样式"
 
   # renpy/common/_developer/inspector.rpym:71
   old "Location"
-  new ""
+  new "位置"
 
   # renpy/common/_developer/inspector.rpym:122
   old "Inspecting Styles of [displayable_name!q]"
-  new ""
+  new "查看 [displayable_name!q] 的样式"
 
   # renpy/common/_developer/inspector.rpym:139
   old "displayable:"
-  new ""
+  new "显示对象"
 
   # renpy/common/_developer/inspector.rpym:145
   old "        (no properties affect the displayable)"
-  new ""
+  new "        （没有属性影响该显示对象）"
 
   # renpy/common/_developer/inspector.rpym:147
   old "        (default properties omitted)"
-  new ""
+  new "        （已省略默认属性）"
 
   # renpy/common/_developer/inspector.rpym:185
   old "<repr() failed>"
-  new ""
+  new "<repr() 失败>"
 
   # renpy/common/_layout/classic_load_save.rpym:170
   old "a"
-  new ""
+  new "a"
 
   # renpy/common/_layout/classic_load_save.rpym:179
   old "q"
-  new ""
+  new "q"
 
   # renpy/common/00iap.rpy:219
   old "Contacting App Store\nPlease Wait..."
-  new ""
+  new "正在连接应用商店\n请稍候…"
 
   # renpy/common/00updater.rpy:419
   old "The Ren'Py Updater is not supported on mobile devices."
-  new ""
+  new "移动设备不支持 Ren'Py 更新程序。"
 
   # renpy/common/00updater.rpy:548
   old "An error is being simulated."
-  new ""
+  new "正在模拟错误。"
 
   # renpy/common/00updater.rpy:738
   old "Either this project does not support updating, or the update status file was deleted."
@@ -875,75 +875,75 @@ translate chinese strings:
 
   # renpy/common/00updater.rpy:1252
   old "While unpacking {}, unknown type {}."
-  new ""
+  new "解压 {} 时遇到未知类型 {}。"
 
   # renpy/common/00updater.rpy:1624
   old "Updater"
-  new ""
+  new "更新程序"
 
   # renpy/common/00updater.rpy:1631
   old "An error has occured:"
-  new ""
+  new "发生错误"
 
   # renpy/common/00updater.rpy:1633
   old "Checking for updates."
-  new ""
+  new "正在检查更新。"
 
   # renpy/common/00updater.rpy:1635
   old "This program is up to date."
-  new ""
+  new "已是最新版本。"
 
   # renpy/common/00updater.rpy:1637
   old "[u.version] is available. Do you want to install it?"
-  new ""
+  new "已发布 [u.version]，要安装吗？"
 
   # renpy/common/00updater.rpy:1639
   old "Preparing to download the updates."
-  new ""
+  new "正在准备下载更新。"
 
   # renpy/common/00updater.rpy:1641
   old "Downloading the updates."
-  new ""
+  new "正在下载更新。"
 
   # renpy/common/00updater.rpy:1643
   old "Unpacking the updates."
-  new ""
+  new "正在解压更新。"
 
   # renpy/common/00updater.rpy:1645
   old "Finishing up."
-  new ""
+  new "即将完成。"
 
   # renpy/common/00updater.rpy:1647
   old "The updates have been installed. The program will restart."
-  new ""
+  new "更新已安装，程序即将重启。"
 
   # renpy/common/00updater.rpy:1649
   old "The updates have been installed."
-  new ""
+  new "更新已安装。"
 
   # renpy/common/00updater.rpy:1651
   old "The updates were cancelled."
-  new ""
+  new "已取消更新。"
 
   # renpy/common/00updater.rpy:1666
   old "Proceed"
-  new ""
+  new "继续"
 
   # renpy/common/00gallery.rpy:627
   old "Image [index] of [count] locked."
-  new ""
+  new "第 [index] 张图片尚未解锁，共 [count] 张。"
 
   # renpy/common/00gallery.rpy:647
   old "prev"
-  new ""
+  new "上一张"
 
   # renpy/common/00gallery.rpy:648
   old "next"
-  new ""
+  new "下一张"
 
   # renpy/common/00gallery.rpy:649
   old "slideshow"
-  new ""
+  new "幻灯片播放"
 
   # renpy/common/00gallery.rpy:650
   old "return"
@@ -951,200 +951,200 @@ translate chinese strings:
 
   # renpy/common/00gltest.rpy:89
   old "Renderer"
-  new ""
+  new "渲染器"
 
   # renpy/common/00gltest.rpy:93
   old "Automatically Choose"
-  new ""
+  new "自动选择"
 
   # renpy/common/00gltest.rpy:100
   old "Force GL Renderer"
-  new ""
+  new "强制使用 GL 渲染器"
 
   # renpy/common/00gltest.rpy:105
   old "Force ANGLE Renderer"
-  new ""
+  new "强制使用 ANGLE 渲染器"
 
   # renpy/common/00gltest.rpy:110
   old "Force GLES Renderer"
-  new ""
+  new "强制使用 GLES 渲染器"
 
   # renpy/common/00gltest.rpy:116
   old "Force GL2 Renderer"
-  new ""
+  new "强制使用 GL2 渲染器"
 
   # renpy/common/00gltest.rpy:121
   old "Force ANGLE2 Renderer"
-  new ""
+  new "强制使用 ANGLE2 渲染器"
 
   # renpy/common/00gltest.rpy:126
   old "Force GLES2 Renderer"
-  new ""
+  new "强制使用 GLES2 渲染器"
 
   # renpy/common/00gltest.rpy:136
   old "Enable (No Blocklist)"
-  new ""
+  new "启用（忽略屏蔽列表）"
 
   # renpy/common/00gltest.rpy:159
   old "Powersave"
-  new ""
+  new "节能模式"
 
   # renpy/common/00gltest.rpy:173
   old "Framerate"
-  new ""
+  new "帧率"
 
   # renpy/common/00gltest.rpy:177
   old "Screen"
-  new ""
+  new "跟随屏幕刷新率"
 
   # renpy/common/00gltest.rpy:181
   old "60"
-  new ""
+  new "60"
 
   # renpy/common/00gltest.rpy:185
   old "30"
-  new ""
+  new "30"
 
   # renpy/common/00gltest.rpy:191
   old "Tearing"
-  new ""
+  new "画面撕裂"
 
   # renpy/common/00gltest.rpy:207
   old "Changes will take effect the next time this program is run."
-  new ""
+  new "更改将在下次启动程序时生效。"
 
   # renpy/common/00gltest.rpy:242
   old "Performance Warning"
-  new ""
+  new "性能警告"
 
   # renpy/common/00gltest.rpy:247
   old "This computer is using software rendering."
-  new ""
+  new "这台电脑正在使用软件渲染。"
 
   # renpy/common/00gltest.rpy:249
   old "This game requires use of GL2 that can't be initialised."
-  new ""
+  new "游戏需要 GL2，但无法初始化。"
 
   # renpy/common/00gltest.rpy:251
   old "This computer has a problem displaying graphics: [problem]."
-  new ""
+  new "这台电脑显示图形时遇到问题。[problem]"
 
   # renpy/common/00gltest.rpy:255
   old "Its graphics drivers may be out of date or not operating correctly. This can lead to slow or incorrect graphics display."
-  new ""
+  new "显卡驱动可能已过时或运行异常，导致画面卡顿或显示错误。"
 
   # renpy/common/00gltest.rpy:259
   old "The {a=edit:1:log.txt}log.txt{/a} file may contain information to help you determine what is wrong with your computer."
-  new ""
+  new "可查看 {a=edit:1:log.txt}log.txt{/a} 文件，了解可能的故障原因。"
 
   # renpy/common/00gltest.rpy:264
   old "More details on how to fix this can be found in the {a=[url]}documentation{/a}."
-  new ""
+  new "有关解决办法，请参阅{a=[url]}文档{/a}。"
 
   # renpy/common/00gltest.rpy:269
   old "Continue, Show this warning again"
-  new ""
+  new "继续，下次仍然提醒"
 
   # renpy/common/00gltest.rpy:273
   old "Continue, Don't show warning again"
-  new ""
+  new "继续，不再提醒"
 
   # renpy/common/00gltest.rpy:281
   old "Change render options"
-  new ""
+  new "更改渲染设置"
 
   # renpy/common/00gamepad.rpy:32
   old "Select Gamepad to Calibrate"
-  new ""
+  new "选择要校准的手柄"
 
   # renpy/common/00gamepad.rpy:35
   old "No Gamepads Available"
-  new ""
+  new "未检测到手柄"
 
   # renpy/common/00gamepad.rpy:54
   old "Calibrating [name] ([i]/[total])"
-  new ""
+  new "正在校准 [name]（[i]/[total]）"
 
   # renpy/common/00gamepad.rpy:58
   old "Press or move the '[control!s]' [kind]."
-  new ""
+  new "请按下或移动“[control!s]”[kind]。"
 
   # renpy/common/00gamepad.rpy:68
   old "Skip (A)"
-  new ""
+  new "跳过 (A)"
 
   # renpy/common/00gamepad.rpy:71
   old "Back (B)"
-  new ""
+  new "返回 (B)"
 
   # renpy/common/_errorhandling.rpym:555
   old "Open"
-  new ""
+  new "打开"
 
   # renpy/common/_errorhandling.rpym:557
   old "Opens the traceback.txt file in a text editor."
-  new ""
+  new "用文本编辑器打开 traceback.txt。"
 
   # renpy/common/_errorhandling.rpym:559
   old "Copy BBCode"
-  new ""
+  new "复制 BBCode"
 
   # renpy/common/_errorhandling.rpym:561
   old "Copies the traceback.txt file to the clipboard as BBcode for forums like https://lemmasoft.renai.us/."
-  new ""
+  new "将错误详情以 BBCode 格式复制到剪贴板，方便发到 https://lemmasoft.renai.us/ 等论坛。"
 
   # renpy/common/_errorhandling.rpym:563
   old "Copy Markdown"
-  new ""
+  new "复制 Markdown"
 
   # renpy/common/_errorhandling.rpym:565
   old "Copies the traceback.txt file to the clipboard as Markdown for Discord."
-  new ""
+  new "将错误详情以 Markdown 格式复制到剪贴板，方便发到 Discord。"
 
   # renpy/common/_errorhandling.rpym:594
   old "An exception has occurred."
-  new ""
+  new "发生异常。"
 
   # renpy/common/_errorhandling.rpym:617
   old "Rollback"
-  new ""
+  new "回退"
 
   # renpy/common/_errorhandling.rpym:619
   old "Attempts a roll back to a prior time, allowing you to save or choose a different choice."
-  new ""
+  new "尝试回到出错前，以便存档或重新选择。"
 
   # renpy/common/_errorhandling.rpym:622
   old "Ignore"
-  new ""
+  new "忽略"
 
   # renpy/common/_errorhandling.rpym:626
   old "Ignores the exception, allowing you to continue."
-  new ""
+  new "忽略异常并继续游戏。"
 
   # renpy/common/_errorhandling.rpym:628
   old "Ignores the exception, allowing you to continue. This often leads to additional errors."
-  new ""
+  new "忽略异常并继续游戏，可能会引发更多错误。"
 
   # renpy/common/_errorhandling.rpym:632
   old "Reload"
-  new ""
+  new "重新加载"
 
   # renpy/common/_errorhandling.rpym:634
   old "Reloads the game from disk, saving and restoring game state if possible."
-  new ""
+  new "从磁盘重新加载游戏，并尽可能保存和恢复进度。"
 
   # renpy/common/_errorhandling.rpym:637
   old "Console"
-  new ""
+  new "控制台"
 
   # renpy/common/_errorhandling.rpym:639
   old "Opens a console to allow debugging the problem."
-  new ""
+  new "打开控制台以调试问题。"
 
   # renpy/common/_errorhandling.rpym:652
   old "Quits the game."
-  new ""
+  new "退出游戏。"
 
   # renpy/common/_errorhandling.rpym:673
   old "Parsing the script failed."
-  new ""
+  new "脚本解析失败。"
